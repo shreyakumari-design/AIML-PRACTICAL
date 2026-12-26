@@ -1,0 +1,6 @@
+# Practical 17: Legal eligibility checker (illustrative rules)
+age = int(input("Enter your age: "))
+print("Voting eligible:", age >= 18)
+print("Driving learner licence (general minimum age 16 for eligible vehicle class):", age >= 16)
+print("Adult employment eligibility (age check only):", age >= 18)
+print("Note: Actual legal eligibility depends on jurisdiction and other conditions.")
